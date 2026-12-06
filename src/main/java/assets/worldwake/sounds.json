@@ -1,0 +1,25 @@
+{
+  "discovery": {
+    "category": "ambient",
+    "sounds": [
+      { "name": "minecraft:block.enchantment_table.use", "volume": 0.8 }
+    ],
+    "subtitle": "subtitles.worldwake.discovery"
+  },
+  "trace_whisper": {
+    "category": "ambient",
+    "sounds": [
+      { "name": "minecraft:block.amethyst_block.chime", "volume": 0.5 },
+      { "name": "minecraft:block.amethyst_block.chime", "pitch": 0.8, "volume": 0.4 }
+    ],
+    "subtitle": "subtitles.worldwake.trace_whisper"
+  },
+  "journal_open": {
+    "category": "players",
+    "sounds": [
+      { "name": "minecraft:item.book.page_turn", "volume": 1.0 },
+      { "name": "minecraft:item.book.page_turn", "pitch": 0.9, "volume": 0.7 }
+    ],
+    "subtitle": "subtitles.worldwake.journal_open"
+  }
+}

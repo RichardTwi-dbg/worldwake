@@ -1,0 +1,10 @@
+{
+  "itemGroup.worldwake": "WORLDWAKE",
+  "item.worldwake.wanderers_journal": "Wanderer's Journal",
+  "item.worldwake.wanderers_journal.desc": "Notes about the living world",
+  "worldwake.journal.title": "Wanderer's Journal",
+  "worldwake.journal.empty": "The pages are still blank. Travel farther.",
+  "subtitles.worldwake.discovery": "A quiet realization",
+  "subtitles.worldwake.trace_whisper": "Distant whisper of the land",
+  "subtitles.worldwake.journal_open": "Journal opens"
+}
